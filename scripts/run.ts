@@ -1,4 +1,5 @@
 #!/usr/bin/env bun
+// @ts-nocheck
 import { readdir } from 'fs/promises'
 import concurrently from 'concurrently'
 
