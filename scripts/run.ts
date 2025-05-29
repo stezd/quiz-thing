@@ -30,7 +30,8 @@ const colors = ['blue', 'green', 'magenta', 'yellow', 'red']
 concurrently(
     paths.map((path, index) => ({
         name: path,
-        command: `cd ${path} && bun run ${command}`,
+        command: `bun run ${command}`,
+        cwd: path,
         prefixColor: colors[index % colors.length]
     }))
 ).result.catch(() => {})
